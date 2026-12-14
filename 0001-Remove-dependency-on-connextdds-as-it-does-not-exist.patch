@@ -1,4 +1,4 @@
-From 8f421d3f29bfa49179a9c51249a925ef30371230 Mon Sep 17 00:00:00 2001
+From 9d5a90849c2e275d234fb144b623ddee6021a697 Mon Sep 17 00:00:00 2001
 From: Thierry Genovese <tgenovese@users.noreply.github.com>
 Date: Mon, 14 Dec 2026 13:37:54 -0500
 Subject: [PATCH] Remove dependency on connextdds as it does not exist on
@@ -9,7 +9,7 @@ Subject: [PATCH] Remove dependency on connextdds as it does not exist on
  1 file changed, 1 deletion(-)
 
 diff --git a/package.xml b/package.xml
-index 0bbabb7..fb6abb1 100644
+index 8c0b04c..2205967 100644
 --- a/package.xml
 +++ b/package.xml
 @@ -25,7 +25,6 @@
